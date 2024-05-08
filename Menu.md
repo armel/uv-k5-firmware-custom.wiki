@@ -82,7 +82,38 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * DUAL RX RESPOND - listens to both frequencies, if signal is received on the secondary frequency it locks to it for a couple of seconds so you can respond to the call (`DWR`)
    * CROSS BAND - always transmits on the primary and listens on the secondary frequency (`XB`)
    * MAIN TX DUAL RX - always transmits on the primary, listens to both (`DW`)
-60. `Sql` - squelch sensitivity level
+1. `Sql` - squelch sensitivity level
+1. `SetLow` - sets Low Power
+   * < 20mW
+   * 125 mW
+   * 250 mW
+   * 500 mW (upper limit under PMR band...)
+   * 1W
+1. `SetPtt` - sets PTT usage
+   * CLASSIC
+   * ONEPUSH
+1. `SetTot` - sets TOT alert
+   * OFF
+   * SOUND
+   * VISUAL
+   * ALL (_VISUAL + SOUND_)
+1. `SetEot` - sets EOT alert
+   * OFF
+   * SOUND
+   * VISUAL
+   * ALL (_VISUAL + SOUND_)
+1. `SetCtr` - sets LCD contrast
+1. `SetInv` - sets LCD inverted (best for night vision)
+1. `SetLck` - sets keyboard lock usage
+   * KEYS
+   * KEYS + PTT (to prevent accidental transmission)
+1. `SetMet` - sets S-Meter design
+   * CLASSIC
+   * TINY (as on the Yeasu FT-65, for example)
+63. `SetGUI` - sets GUI design
+   * CLASSIC (big font, less informations)
+   * TINY (small font, more informations)
+  
 
 # Hidden menu
 
