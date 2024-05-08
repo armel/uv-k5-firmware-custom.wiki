@@ -128,7 +128,7 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the
     * (137-174, 400-438)
     * PMR 446
     * DISABLE ALL - disables TX on all frequencies
-    * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
+    * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `Tx 200` - enables TX on 200MHz
 1. `Tx 350` - enables TX on 350MHz
 1. `Tx 500` - enables TX on 500MHz
