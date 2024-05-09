@@ -12,6 +12,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * long press - deletes all input, exits DTMF input box, exits monitor mode, exits `ScnRng`
 ## `UP/DOWN`
 * Move Upward/Downward in Menu, Frequency, Settings, etc.
+* `F+` - increase or decrease Squelch value.
 ## `1 BAND`
 * `F+`
   * in **frequency mode** - switches frequency bands 1-7, there is also band 7+ for >1GHz frequencies
