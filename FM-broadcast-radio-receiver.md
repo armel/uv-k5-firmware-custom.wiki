@@ -1,10 +1,10 @@
-# BROADCAST FM
+# Broadcast FM
 
 The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it uses a separate chip (BK1080). RDS is not supported.
 
 _During broadcast reception the active VFO still has priority. This means that any reception on the active VFO will temporarily disable broadcast reception and the radio switches to VFO reception. At the end of VFO reception the radio switches back to broadcast._
 
-# BASIC OPERATION
+# Basic operations
 
 * `F` + `0 FM` or long press `0 FM` or [custom button function](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#custom-button-functions) starts broadcast reception
 * `Exit` or using above start command, when radio is in FM radio mode, ends broadcast reception
