@@ -12,7 +12,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * long press - deletes all input, exits DTMF input box, exits monitor mode, exits `ScnRng`
 ## `UP/DOWN`
 * Move Upward/Downward in Menu, Frequency, Settings, etc.
-* `F+` - increase or decrease Squelch value.
+* `F+` - increases or decreases the Squelch value.
 ## `1 BAND`
 * `F+`
   * in **frequency mode** - switches frequency bands 1-7, there is also band 7+ for >1GHz frequencies
@@ -69,11 +69,13 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `Side button I` 
 * short press - user programmable in the menu: `F1Shrt`
 * long press - user programmable in the menu: `F1Long`
+* `F+` - increases the Step value in VFO mode
 
 ## `Side button II` 
 * short press - user programmable in the menu: `F2Shrt`
 * long press - user programmable in the menu: `F2Long`
 * this button can also be used to send tone 1750Hz by holding it together with `PTT` button
+* `F+` - decreases the Step value in VFO mode
 
 # External key/microphone
 ## `PTT` 
