@@ -1,6 +1,6 @@
 Flashing firmware is possible with a separate program, but can now be done much more easily from your web browser (Only Chromium based browsers such as Chrome, Edge, Opera).
 
-Just goto the page with official released [egzumer firmware releases](https://github.com/armel/uv-k5-firmware-custom/releases).
+Just goto the page with official released [f4hwn firmware releases](https://github.com/armel/uv-k5-firmware-custom/releases).
 
 * Use a Baofeng/Kenwood-like USB-2-Serial-cable and connect it to your computer.
 * Switch off UV-K5
