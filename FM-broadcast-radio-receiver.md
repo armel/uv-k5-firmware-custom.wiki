@@ -25,7 +25,7 @@ In MR-mode entering `01`.. `20` selects a memory channel. Use `UP/DOWN` to step 
 
 In MR-mode pressing `M` allows to delete that memory channel.
 
-# SCANNING FOR STATIONS FROM FM-VFO
+# Scanning for stations from FM-VFO
 
 ## Auto scan 
 
