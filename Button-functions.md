@@ -5,7 +5,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `M` 
 * short press - enter menu
 * short press while channel/frequency scanning - last found channel is preserved on the screen
-* long press while channel scanning to temporarily exclude a memory channel (not working with * SCAN ALL)
+* long press while channel scanning - temporarily exclude a memory channel (not working with * SCAN ALL)
 * long press - user programmable in the menu: `M Long`
 ## `EXIT`
 * short press - exits current menu/function, deletes one digit in an input box
