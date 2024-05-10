@@ -39,11 +39,11 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * `F+` - turns on/off VOX mode
 * long press - same
 ## `8 R`
-* `F+` - turns on reverse mode for channel that have frequency offset set. It will replace TX frequency with RX frequency.
-* long press - same
+* `F+` - enables the manual backlight management and switches the backlight on or off 
+* long press - turns on reverse mode for channel that have frequency offset set. It will replace TX frequency with RX frequency.
 ## `9 Call`
-* `F+` - switches current channel to the `1-Call` channel set in the radio.
-* long press - same
+* `F+` - disables the manual backlight management 
+* long press - switches current channel to the `1-Call` channel set in the radio.
 ## `0 FM`
 * `F+` - turns on FM radio
 * long press - same
