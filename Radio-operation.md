@@ -12,7 +12,7 @@ In the `channel mode` you can switch between saved memory channels. Memory chann
 > [!WARNING]
 Do not use Quansheng CPS it overwrites custom settings.
 
-# Frequency/Memory scanning
+# Frequency / Memory scanning
 
 ## Frequency scanning
 
@@ -30,7 +30,7 @@ To start a frequency scan switch a VFO in frequency mode. Set a start frequency.
 
 `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](./Spectrum-analyzer).
 
-## Memory-channels scanning
+## Memory channels scanning
 
 To scan channels saved in the radio memory switch the VFO to Memory mode.
 
@@ -38,19 +38,19 @@ The radio has 2 scanning lists. Each memory-channel can belong to 0, 1 or 2 list
 
 If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#custom-button-functions) or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: 1, 2 or infinite symbol (infinite symbol means: All memory channels). Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1` or `SList2`.
 
-## Common frequency/channel scanning features
+## Common frequency / channel scanning features
 
-You can change the scan direction while scanning with `UP/DOWN` buttons.
+You can change the scan direction while scanning with `UP` and `DOWN` buttons.
 
-The scan can be stopped with the `EXIT` button, the search result will be ignored and frequency/channel will return to the one that was set before scan begun. Alternatively you can stop the scan with `PTT` or `MENU` button in which case the frequency/channel will be set to the last channel where transmission was found.
+The scan can be stopped with the `EXIT` button, the search result will be ignored and frequency/channel will return to the one that was set before scan begun. Alternatively you can stop the scan with `PTT` or `MENU` button in which case the frequency / channel will be set to the last channel where transmission was found.
 
-# Single frequency scanning (frequency copy), DCS/CTCSS scanning
+# Single frequency scanning (frequency copy), DCS / CTCSS scanning
 
 This function will allow you to find out and copy frequency and coding settings. The frequency search will only work for strong signals. The transmitting radio has to be close. To start a frequency copy (FC) function use `4 FC` function button. Scanner screen will open. Push and hold a PTT button on the other radio. Wait couple of seconds until frequency and code (if used) appears on the screen. The settings can be saved with the `MENU` button. The settings will be save either to a channel or the main VFO, depending in which mode you started the scan.
 
-You can also search only the DCS/CTCSS code for a frequency set on the main VFO. Choose desired frequency or channel and press `F` + `* SCAN`. The same screen will appear, but the frequency search will be omitted, instead the frequency of the main VFO will be used. Wait for a signal to appear or press the PTT on the other radio. It takes 1-2sec for the code to be found. The save procedure is the same as above.
+You can also search only the DCS / CTCSS code for a frequency set on the main VFO. Choose desired frequency or channel and press `F` + `* SCAN`. The same screen will appear, but the frequency search will be omitted, instead the frequency of the main VFO will be used. Wait for a signal to appear or press the PTT on the other radio. It takes 1-2sec for the code to be found. The save procedure is the same as above.
 
-There is another option of DCS/CTCSS code scanning. Choose desired frequency or a channel. Go to the menu `RxDCS` or `RxCTCS`. Enter the menu option and press `* SCAN` button. A SCAN label will appear. Wait for a radio signal or press the PTT button on the other radio. When code is found the SCAN label will disappear, to save confirm the option with the `MENU` button. It doesn't matter on which of the two menu items you start the scan. Both DCS and CTCSS will always be found, and the menu entry will be changed to the correct one.
+There is another option of DCS / CTCSS code scanning. Choose desired frequency or a channel. Go to the menu `RxDCS` or `RxCTCS`. Enter the menu option and press `* SCAN` button. A SCAN label will appear. Wait for a radio signal or press the PTT button on the other radio. When code is found the SCAN label will disappear, to save confirm the option with the `MENU` button. It doesn't matter on which of the two menu items you start the scan. Both DCS and CTCSS will always be found, and the menu entry will be changed to the correct one.
 
 # 1750 Hz toneburst for repeater access
 
@@ -62,7 +62,7 @@ When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-b
 
 **This modification is UNTESTED and is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and its chipset. DO NOT transmit on illegal frequencies. DO use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, litigation, or other consequences of the misuse of this research firmware and do not accept any culpability. By installing any firmware from this repository, you accept full responsibility for any consequences that may arise and waive the right to pursue legal action against the author(s).**
 
-This option won't give you ability to transmit in any other modulation than FM, this is a hardware limitation. Switching to AM or SSB only switches AF audio output mode of a RF IC. It doesn't switch the whole IC into AM/SSB mode. This is for listening only. This firmware is also built with additional lock that blocks TX when AM or SSB is on.
+This option won't give you ability to transmit in any other modulation than FM, this is a hardware limitation. Switching to AM or SSB only switches AF audio output mode of a RF IC. It doesn't switch the whole IC into AM / SSB mode. This is for listening only. This firmware is also built with additional lock that blocks TX when AM or SSB is on.
 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
