@@ -52,7 +52,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `F1Long` - `SIDE BUTTON 1️⃣` long press function
 1. `F2Shrt` - `SIDE BUTTON 2️⃣` short press function
 1. `F2Long` - `SIDE BUTTON 2️⃣` long press function
-1. `M Long` - menu button long press function
+1. `M Long` - menu `M` button long press function
 1. `KeyLck` - auto keypad lock option
 1. `TxTOut` - max transmission time limit
 1. `BatSav` - battery save option, a rate between active time and sleep time
