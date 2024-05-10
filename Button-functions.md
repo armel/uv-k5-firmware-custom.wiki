@@ -100,7 +100,7 @@ Available functions:
 * SCAN - start channels/frequency scanning
 * VOX - turn voice activation function on/off
 * FM RADIO - turn FM radio on/off
-* 1750Hz - send 1750Hz
+* 1750Hz - send 1750Hz toneburst
 * LOCK KEYPAD - lock/unlock the keypad
 * SWITCH VFO - change main VFO to upper/lower
 * VFO/MR - change current VFO mode, frequency mode or channel mode
