@@ -24,7 +24,7 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 <br> 
 
 # Detail Monitor screen
-<img src="https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/e5bbde26-06a8-4dd6-8434-74ae99a8e101" width=300 />
+<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Spectrum_LNA.png" width=256 />
 
 ##  Button functions
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
