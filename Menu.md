@@ -16,7 +16,7 @@ Once the menu item is selected, pressing the up and down arrow keys will adjust 
 
 The number in front of the menu-item-description is a **_menu item number_** that can be used for quick selection
 1. `Step` - step of the frequency (in kHz), up/down buttons change frequency by this value, also you can only set a frequency that is multiple of half of this value.
-1. `TxPwr` - radio output power (LOW/MID/HIGH)
+1. `TxPwr` - radio output power (LOW / MID / HIGH). Note that LOW power can be tune via the SetLow menu (55/63). 
 1. `RxDCS` - receiver Digital-Coded Squelch, if you enable this, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `RxCTCS` - receiver Continuous Tone-Coded Squelch System, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `TxDCS` - transmitter Digital-Coded Squelch, radio will send given code while transmitting
@@ -27,8 +27,8 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * WIDE - 25kHz
    * NARROW - 12.5kHz
 1. `BusyCL` - busy channel lockout, blocks radio from transmitting when signal is being received
-1. `Compnd` - compander (compressor/expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
-1. `Demodu` - demodulator mode, default is FM, AM/USB can be used for listening only
+1. `Compnd` - compander (compressor / expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
+1. `Demodu` - demodulator mode, default is FM, AM / USB can be used for listening only
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
 1. `ChSave` - save current setting to a memory channel
@@ -48,10 +48,10 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * CARRIER - resume scan after signal disappears
    * TIMEOUT - resume scan after 5 seconds pause
    * STOP - after receiving a signal, stop the scan
-1. `F1Shrt` - side button 1 short press function
-1. `F1Long` - side button 1 long press function
-1. `F2Shrt` - side button 2 short press function
-1. `F2Long` - side button 2 long press function
+1. `F1Shrt` - side button 1️⃣ short press function
+1. `F1Long` - side button 1️⃣ long press function
+1. `F2Shrt` - side button 2️⃣ short press function
+1. `F2Long` - side button 2️⃣ long press function
 1. `M Long` - menu button long press function
 1. `KeyLck` - auto keypad lock option
 1. `TxTOut` - max transmission time limit
