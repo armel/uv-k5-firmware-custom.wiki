@@ -99,7 +99,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * SOUND
    * VISUAL
    * ALL (_VISUAL + SOUND_)
-1. `SetEot` - sets EOT alert
+1. `SetEot` - sets EOT alert (useful for pauses between 2 transmissions)
    * OFF
    * SOUND
    * VISUAL
@@ -111,7 +111,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * KEYS + PTT (to prevent accidental transmission)
 1. `SetMet` - sets S-Meter design
    * CLASSIC
-   * TINY (as on the Yeasu FT-65, for example)
+   * TINY (as on the Yeasu FT4 or FT-65, for example)
 63. `SetGUI` - sets GUI design
    * CLASSIC (big font, less informations)
    * TINY (small font, more informations)
@@ -128,7 +128,7 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the
     * GB HAM (144-148, 430-440)
     * (137-174, 400-430)
     * (137-174, 400-438)
-    * PMR 446
+    * PMR 446 - **disables TX on all frequencies except on PMR 446 band**
     * DISABLE ALL - disables TX on all frequencies
     * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `Tx 200` - enables TX on 200MHz
