@@ -16,6 +16,8 @@ Anyway, have fun.
 
 # Additional features
 
+Here's a list of the changes I've made...
+
 * improve default power settings level (Low ~125mW, Mid ~2W and High ~5W),
 * improve s-meter (IARU recommandations),
 * improve UI: 
@@ -30,26 +32,26 @@ Anyway, have fun.
     * CTCSS or DCS value,
     * KeyLock message,
     * last RX,
-    * move BatTxt  menu from 34/63 to 30/63 (just after BatSave menu 29/63),
-    * rename BackLt to BLTime,
-    * rename BltTRX to BLTxRx,
+    * move `BatTxt` menu from 34/63 to 30/63 (just after `BatSave` menu 29/63),
+    * rename `BackLt` to `BLTime`,
+    * rename `BltTRX` to `BLTxRx`,
     * and more...
 * new menu entries:
-    * add SetLow menu to set low power (<20mW, 125mW, 250mW, 500mW and 1W),
-    * add SetPtt menu to set PTT mode (Classic or OnePush),
-    * add SetTot menu to set TOT alert (Off, Sound, Visual, All),
-    * add SetCtr menu to set contrast (0 to 15),
-    * add SetInv menu to set screen in invert mode (Off or On),
-    * add SetEot menu to set EOT (End Of Transmission) alert (Off, Sound, Visual, All),
-    * add SetMet menu to set s-meter style (Classic or Tiny),
-    * add SetLck menu to set what is locked (Keys or Keys + PTT),
-    * add SetGui menu to set font size on the VFO baseline (Classic or Tiny),
-    * rename BatVol menu (52/63) to SysInf, which displays the firmware version in addition to the battery status,
-    * improve PonMsg menu,
-    * improve BackLt menu,
-    * improve TxTOut menu,
+    * add `SetLow` menu to set low power (<20mW, 125mW, 250mW, 500mW and 1W),
+    * add `SetPtt` menu to set PTT mode (Classic or OnePush),
+    * add `SetTot` menu to set TOT alert (Off, Sound, Visual, All),
+    * add `SetCtr` menu to set contrast (0 to 15),
+    * add `SetInv` menu to set screen in invert mode (Off or On),
+    * add `SetEot` menu to set EOT (End Of Transmission) alert (Off, Sound, Visual, All),
+    * add `SetMet` menu to set s-meter style (Classic or Tiny),
+    * add `SetLck` menu to set what is locked (Keys or Keys + PTT),
+    * add `SetGui` menu to set font size on the VFO baseline (Classic or Tiny),
+    * rename `BatVol` menu (52/63) to `SysInf`, which displays the firmware version in addition to the battery status,
+    * improve `PonMsg` menu,
+    * improve `BackLt` menu,
+    * improve `TxTOut` menu,
 * improve status bar,
-    * add SetPtt mode in status bar,
+    * add `SetPtt` mode in status bar,
     * change font and bitmaps,
     * move USB icon to left of battery information,
     * add RX and TX timers,
@@ -58,12 +60,11 @@ Anyway, have fun.
     * SWITCH PTT, 
     * SWITCH WIDE NARROW,
     * 1750Hz,
-    * BlMin Tmp Off,
 * new key combinations:
-    * add the F + UP or F + DOWN key combination to dynamically change the Squelch level,
-    * add the F + F1 or F + F2 key combination to dynamically change the Step,
-    * add F + 8 to quickly switch backlight between BLMin and BLMax on demand (this bypass BackLt strategy),
-    * add F + 9 to return to BackLt strategy,
+    * add the `F + UP` or `F + DOWN` key combination to dynamically change the Squelch level,
+    * add the `F + F1` or `F + F2` key combination to dynamically change the Step,
+    * add `F + 8` to quickly switch backlight between BLMin and BLMax on demand (this bypass BackLt strategy),
+    * add `F + 9` to return to BackLt strategy,
     * add long press on MENU, in * SCAN mode, to temporarily exclude a memory channel if (not working with * SCAN ALL).
 * many fix:
     * squelch, 
