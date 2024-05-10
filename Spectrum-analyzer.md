@@ -15,9 +15,9 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * `3` / `9` - increases/decreases maximum dB value (vertical scale)
 * `6` - toggles receiver bandwidth
 * `*` / `F` - increases/decreases squelch level
-* `0` - toggles modulation type (FM/AM/USB)
-* `Side Button I` - excludes current frequency from the spectrum scan
-* `Side Button II` - toggles backlight
+* `0` - toggles modulation type (FM / AM / USB)
+* `Side Button 1️⃣` - excludes current frequency from the spectrum scan
+* `Side Button 2️⃣` - toggles backlight
 * `EXIT` - exits to a previous screen/function
 * `PTT` - switches screen to _**detail monitoring**_ of last received frequency (_see below_)
 
@@ -25,7 +25,7 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 <img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Spectrum_LNA.png" width=256 />
 
 ##  Button functions
-* `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
+* `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP` and `DOWN` buttons
    * LNAs - Short Low Noise Amplifier
    * LNA - Low Noise Amplifier
    * PGA - Programmable Gain Amplifier
