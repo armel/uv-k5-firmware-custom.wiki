@@ -16,8 +16,8 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * `6` - toggles receiver bandwidth
 * `*` / `F` - increases/decreases squelch level
 * `0` - toggles modulation type (FM / AM / USB)
-* `Side Button 1️⃣` - excludes current frequency from the spectrum scan
-* `Side Button 2️⃣` - toggles backlight
+* `Side button 1️⃣` - excludes current frequency from the spectrum scan
+* `Side button 2️⃣` - toggles backlight
 * `EXIT` - exits to a previous screen/function
 * `PTT` - switches screen to _**detail monitoring**_ of last received frequency (_see below_)
 
