@@ -48,10 +48,10 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * CARRIER - resume scan after signal disappears
    * TIMEOUT - resume scan after 5 seconds pause
    * STOP - after receiving a signal, stop the scan
-1. `F1Shrt` - side button 1️⃣ short press function
-1. `F1Long` - side button 1️⃣ long press function
-1. `F2Shrt` - side button 2️⃣ short press function
-1. `F2Long` - side button 2️⃣ long press function
+1. `F1Shrt` - `SIDE BUTTON 1️⃣` short press function
+1. `F1Long` - `SIDE BUTTON 1️⃣` long press function
+1. `F2Shrt` - `SIDE BUTTON 2️⃣` short press function
+1. `F2Long` - `SIDE BUTTON 2️⃣` long press function
 1. `M Long` - menu button long press function
 1. `KeyLck` - auto keypad lock option
 1. `TxTOut` - max transmission time limit
