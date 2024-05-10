@@ -10,6 +10,8 @@ Once the desired menu item is highlighted, pressing the `M`enu key will enter in
 
 Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
 
+<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Menu.png" width=256 />
+
 # Main menu
 
 The number in front of the menu-item-description is a **_menu item number_** that can be used for quick selection
