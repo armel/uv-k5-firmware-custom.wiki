@@ -34,9 +34,9 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `ChSave` - save current setting to a memory channel
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
-   * Use `UP` and `DOWN` keys to select a channel to edit
+   * Use `UP` and `DOWN` buttons to select a channel to edit
    * Press the `M` button again to enter edit name mode
-   * Use `UP` and `DOWN` keys or digits (0 ~ 9) to cycle the letters etc.
+   * Use `UP` and `DOWN` buttons or digits (0 ~ 9) to cycle the letters etc.
    * Press the `M` button to move to the next character position
    * Repeat above two steps till you reach the end
    * When "Sure?" pops up, press `M` button to save, or Exit to cancel
