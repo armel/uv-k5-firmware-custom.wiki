@@ -5,7 +5,6 @@ The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it u
 _During broadcast reception the active VFO still has priority. This means that any reception on the active VFO will temporarily disable broadcast reception and the radio switches to VFO reception. At the end of VFO reception the radio switches back to broadcast._
 
 <img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/FM.png" width=256 />
-<br><br>
 
 # Basic operations
 
