@@ -26,6 +26,8 @@ To start a frequency scan switch a VFO in frequency mode. Set a start frequency.
 
 `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](./Spectrum-analyzer).
 
+<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_ScanRange.png" width=256 />
+
 ## Memory-channels scanning
 
 To scan channels saved in the radio memory switch the VFO to Memory mode.
