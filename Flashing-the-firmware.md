@@ -8,7 +8,7 @@ Just goto the page with official released [f4hwn firmware releases](https://gith
 * Then press the programming cable _firmly_ into the radio
 
 * Select the latest/desired firmware and look for 
-`🗲FLASH WITH A BROWSER🗲`
+`💾 FLASH WITH A BROWSER 💾`
 and the build-in _UV-mod-programming-page_ start.
 Just wait a moment and the firmware is loaded, or select a different file from your PC. 
 
