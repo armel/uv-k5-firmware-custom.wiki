@@ -62,8 +62,8 @@ Buttons have functions assigned to them, these functions can be activated by eit
 
 ## `PTT` 
 * Push To Talk button. Note that, there are 2 modes : CLASSIC and ONEPUSH (take a look at menu SetPtt 56/63)
-* * CLASSIC : PTT works as usual. Press the PTT to start transmitting and release it to stop.
-* * ONEPUSH : PTT works like a switch. Press the PTT to start transmitting, and release it whenever you like - the transmission is still active. Press the PTT again, when you want and release it to stop transmitting. It works like on OpenGD77 (if you know it). No more cramps.
+* * CLASSIC - PTT works as usual. Press the PTT to start transmitting and release it to stop.
+* * ONEPUSH - PTT works like a switch. Press the PTT to start transmitting, and release it whenever you like - the transmission is still active. Press the PTT again, when you want and release it to stop transmitting. It works like on OpenGD77 (if you know it). No more cramps.
 
 * when this button is used to stop channel/frequency scanning, last found channel is preserved on the screen
 * held together with `Function button II` transmits tone 1750Hz
