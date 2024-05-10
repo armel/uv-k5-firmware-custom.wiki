@@ -4,11 +4,11 @@ The menu can be accessed with the `M` button _(short press)_.
 
 Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted and current value for that menu item will be shown on the right. Also, at the bottom left side a number of the menu item will be shown, ranging from 01 to the highest number. 
 
-To find the menu item to access, the `UP` and `DOWN` arrow keys may be used, or the **_menu item number_** (see lists below) may be entered on the numeric keypad. For instance, to access the `SysInf` settings, a number 52 can be entered on the keypad.
+To find the menu item to access, the `UP` and `DOWN` arrow buttons may be used, or the **_menu item number_** (see lists below) may be entered on the numeric keypad. For instance, to access the `SysInf` settings, a number 52 can be entered on the keypad.
 
-Once the desired menu item is highlighted, pressing the `M`enu key will enter into that menu item.
+Once the desired menu item is highlighted, pressing the `M` button will enter into that menu item.
 
-Once the menu item is selected, pressing the `UP` and `DOWN` arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
+Once the menu item is selected, pressing the `UP` and `DOWN` arrow buttons will adjust the setting for that menu item. To confirm the selection, press the `M` button. To cancel the selection, press the `EXIT` key.
 
 <img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Menu.png" width=256 />
 
@@ -35,11 +35,11 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
    * Use `UP` and `DOWN` keys to select a channel to edit
-   * Press the `M`enu button again to enter edit name mode
+   * Press the `M` button again to enter edit name mode
    * Use `UP` and `DOWN` keys or digits (0 ~ 9) to cycle the letters etc.
-   * Press the `M`enu button to move to the next character position
+   * Press the `M` button to move to the next character position
    * Repeat above two steps till you reach the end
-   * When "Sure?" pops up, press `M` to save, or Exit to cancel
+   * When "Sure?" pops up, press `M` button to save, or Exit to cancel
    * Press Exit at any time to cancel the edit and return to main menu.
 1. `SList` - selects which channel is used by memory channel scanner
 1. `SList1` - channels assigned to scan list 1
@@ -52,7 +52,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `F1Long` - `SIDE BUTTON 1️⃣` long press function
 1. `F2Shrt` - `SIDE BUTTON 2️⃣` short press function
 1. `F2Long` - `SIDE BUTTON 2️⃣` long press function
-1. `M Long` - `M`enu button long press function
+1. `M Long` - `M` button long press function
 1. `KeyLck` - auto keypad lock option
 1. `TxTOut` - max transmission time limit
 1. `BatSav` - battery save option, a rate between active time and sleep time
