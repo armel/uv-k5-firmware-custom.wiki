@@ -54,7 +54,7 @@ There is another option of DCS / CTCSS code scanning. Choose desired frequency o
 
 # 1750 Hz toneburst for repeater access
 
-When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-button-II`](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#side-button-2%EF%B8%8F%E2%83%A3)
+When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Side button 2️⃣`](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#side-button-2%EF%B8%8F%E2%83%A3).
 
 # TX on all bands
 
