@@ -119,7 +119,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 
 # Hidden menu
 
-Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and than Release All Keys.
+Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys.
 
 64. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
