@@ -69,12 +69,12 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * held together with `Function button II` transmits tone 1750Hz
 * held together with any of the front keypad buttons transmits DTMF codes
 
-## `Side button I` 
+## `Side button 1️⃣` 
 * short press - user programmable in the menu: `F1Shrt`
 * long press - user programmable in the menu: `F1Long`
 * `F+` - increases the Step value in VFO mode
 
-## `Side button II` 
+## `Side button 2️⃣` 
 * short press - user programmable in the menu: `F2Shrt`
 * long press - user programmable in the menu: `F2Long`
 * this button can also be used to send tone 1750Hz by holding it together with `PTT` button
@@ -89,10 +89,10 @@ Buttons have functions assigned to them, these functions can be activated by eit
 
 # Custom button functions
 3 buttons can have its function changed. To change the function go to menu:
-* `F1Shrt` - side button 1, short press
-* `F1Long` - side button 2, long press
-* `F2Shrt` - side button 1, short press
-* `F2Long` - side button 2, long press
+* `F1Shrt` - side button 1️⃣, short press
+* `F1Long` - side button 1️⃣, long press
+* `F2Shrt` - side button 2️⃣, short press
+* `F2Long` - side button 2️⃣, long press
 * `M Long` - menu button, long press
 
 Available functions:
