@@ -10,7 +10,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `EXIT`
 * short press - exits current menu/function, deletes one digit in an input box
 * long press - deletes all input, exits DTMF input box, exits monitor mode, exits `ScnRng`
-## `UP/DOWN`
+## `UP` and `DOWN`
 * Move Upward/Downward in Menu, Frequency, Settings, etc.
 * `F+` - increases or decreases the Squelch value.
 ## `1 BAND`
