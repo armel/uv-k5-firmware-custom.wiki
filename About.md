@@ -84,3 +84,6 @@ Here's a list of the changes I've made...
 
 # Some screenshots
 
+|![DW Classic](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Classic.png)|![DW Tiny](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png)|
+|:--:|:--:|
+| Dual Watch Classic |  Dual Watch Tiny |
