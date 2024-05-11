@@ -62,10 +62,10 @@ Here's a list of the changes I've made...
     * 1750Hz,
 * new key combinations:
     * add the `F + UP` or `F + DOWN` key combination to dynamically change the Squelch level,
-    * add the `F + F1` or `F + F2` key combination to dynamically change the Step,
+    * add the `F + Side button 1️⃣` or `F + Side button 2️⃣` key combination to dynamically change the Step,
     * add `F + 8` to quickly switch backlight between BLMin and BLMax on demand (this bypass BackLt strategy),
     * add `F + 9` to return to BackLt strategy,
-    * add long press on MENU, in * SCAN mode, to temporarily exclude a memory channel if (not working with * SCAN ALL).
+    * add long press on `MENU` button, in * SCAN mode, to temporarily exclude a memory channel if (not working with * SCAN ALL).
 * many fix:
     * squelch, 
     * s-meter,
