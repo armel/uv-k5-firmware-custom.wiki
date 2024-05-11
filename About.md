@@ -81,3 +81,6 @@ Here's a list of the changes I've made...
 * remove blink and SOS functionality, 
 * code refactoring and many memory optimization,
 * and more...
+
+# Some screenshots
+
