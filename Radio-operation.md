@@ -16,8 +16,7 @@ Do not use Quansheng CPS it overwrites custom settings.
 
 At the top of the screen, on the first line, appears the status bar. It displays many information. Here are some examples:
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_OP_LOCK_PERCENT_BAT.png" width=256 />
-
+|![1](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_OP_LOCK_PERCENT_BAT.png)|!FooBar|
 
 
 # Frequency / Memory scanning
