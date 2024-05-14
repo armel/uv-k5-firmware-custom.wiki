@@ -12,6 +12,14 @@ In the `channel mode` you can switch between saved memory channels. Memory chann
 > [!WARNING]
 Do not use Quansheng CPS it overwrites custom settings.
 
+# Status bar
+
+At the top of the screen, on the first line, appears the status bar. It displays many information. Here are some examples:
+
+<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_OP_LOCK_PERCENT_BAT.png" width=256 />
+
+
+
 # Frequency / Memory scanning
 
 ## Frequency scanning
