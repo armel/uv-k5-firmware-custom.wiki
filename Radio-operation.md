@@ -20,9 +20,9 @@ At the top of the screen, on the first line, appears the status bar. It displays
 | --- | --- |
 |![1](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_OP_LOCK_PERCENT_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, OP means PTT is set to ONEPUSH, the lock icon means the keypad is locked, and you see the battery percentage. |
 |![2](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_CL_LOCK_VOLTAGE_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, CL means PTT is set to CLASSIC, the lock icon means the keypad is locked, and you see the battery voltage. |
-|![3](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_MO_OP_F_PERCENT_BAT.png) | PS means PowerSave is activated, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the F icon means the F function key is locked, and you see the battery voltage. |
+|![3](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_MO_OP_F_PERCENT_BAT.png) | PS means PowerSave is activated, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the F icon means the F function key is activated, and you see the battery percentage. |
 |![4](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/MO_OP_BL_PERCENT_BAT.png) | MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percent.  |
-|![5](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/CT_MO_OP_BL_PERCENT_BAT.png) | RX timer, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percent.   |
+|![5](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/CT_MO_OP_BL_PERCENT_BAT.png) | RX timer, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.   |
 
 
 # Frequency / Memory scanning
