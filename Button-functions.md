@@ -105,10 +105,11 @@ Available functions:
 * FM RADIO - turn FM radio ON / OFF
 * 1750Hz - send 1750Hz toneburst
 * LOCK KEYPAD - lock / unlock the keypad
-* SWITCH VFO - change main VFO to upper/lower
-* VFO/MR - change current VFO mode, frequency mode or channel mode
-* SWITCH DEMODUL - switch to the next demodulation mode FM / AM / USB
-* SWITCH RX MODE - switch display mode DW / DWR / XB / MO
-* SWITCH PTT - switch PTT mode CLASSIC / ONEPUSH
-* SWITCH WIDE NARROW - switch between WIDE and NARROW
+* VFO A VFO B - change main VFO to upper/lower
+* VFO MEM - change current VFO mode, frequency mode or memory channel mode
+* MODE - switch to the next demodulation mode FM / AM / USB
+* RX MODE - switch display mode DW / DWR / XB / MO
+* MAIN ONLY - switch display mode between [DW / DWR / XB] and MO
+* PTT - switch PTT mode CLASSIC / ONEPUSH
+* WIDE NARROW - switch between WIDE and NARROW
 
