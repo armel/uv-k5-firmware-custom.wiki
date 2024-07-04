@@ -125,11 +125,13 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
 64. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
+    * CA HAM (144-148, 430-450)
     * CE HAM (144-146, 430-440)
     * GB HAM (144-148, 430-440)
     * (137-174, 400-430)
     * (137-174, 400-438)
     * PMR 446 - **disables TX on all frequencies except on PMR 446 band**
+    * GMRS, FRS, MURS
     * DISABLE ALL - disables TX on all frequencies
     * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `Tx 200` - enables TX on 200MHz
