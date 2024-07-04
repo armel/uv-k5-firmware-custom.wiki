@@ -31,6 +31,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `Mode` - demodulation mode, default is FM, AM / USB can be used for listening only
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
+1. `ScAdd3` - add channel to scan list 3
 1. `ChSave` - save current setting to a memory channel
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
@@ -44,6 +45,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SList` - selects which channel is used by memory channel scanner
 1. `SList1` - channels assigned to scan list 1
 1. `SList2` - channels assigned to scan list 2
+1. `SList3` - channels assigned to scan list 3
 1. `ScnRev` - scan resume mode
    * CARRIER - resume scan after signal disappears
    * TIMEOUT - resume scan after 5 seconds pause
@@ -76,7 +78,6 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `D ST` - DTMF side tone switch, lets you hear transmitted tones in the radio speaker
 1. `D Prel` - DTMF pre-load time
 1. `D Live` - displays DTMF codes received by radio in the middle of the screen
-1. `AM Fix` - activates autogain AM fix function
 1. `VOX` - voice TX activation sensitivity level VOX Setting
 1. `SysInf` - battery voltage and percentage
 1. `RxMode` - sets how the upper and lower frequency is used
