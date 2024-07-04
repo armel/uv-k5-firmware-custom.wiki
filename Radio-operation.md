@@ -55,6 +55,8 @@ The radio has 3 scanning lists. Each memory-channel can belong to 0, 1, 2 or 3 l
 
 If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#custom-button-functions) or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: `0`, `1`, `2`, `3`, `123` or `ALL`. Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1`, `SList2` and `SList3`.
 
+Note that, during scan, you can change scan list by toggle key 0 (List 0), 1 (List 1), 2 (List 2), 3 (List 3), 4 (List 123), 5 (ALL).
+
 ## Common frequency / channel scanning features
 
 You can change the scan direction while scanning with `UP` and `DOWN` buttons.
