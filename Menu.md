@@ -113,7 +113,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetMet` - sets S-Meter design
    * CLASSIC
    * TINY (as on the Yeasu FT4 or FT-65, for example)
-63. `SetGUI` - sets GUI design
+1. `SetGUI` - sets GUI design
    * CLASSIC (big font, less informations)
    * TINY (small font, more informations)
   
