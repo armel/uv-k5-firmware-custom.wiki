@@ -124,7 +124,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys.
 
-64. `F Lock` - sets the TX frequency band plan. 
+65. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
     * CA HAM (144-148, 430-450)
@@ -141,7 +141,7 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
 1. `Tx 500` - enables TX on 500MHz
 1. `350 En` - enables RX on 350MHz
 1. `BatCal` - battery calibration, measure the voltage on the back of the radio, and adjust the value in the menu accordingly
-1. `BatTyp` - battery type, 1600mAh and 2200mAh battery has very different discharge curve, this is used to calculate battery level percentage
+1. `BatTyp` - battery type, 1600mAh, 2200mAh and 3500mAh battery has very different discharge curve, this is used to calculate battery level percentage
 1. `Reset` - resets radio configuration settings
    * VFO - removes only channel settings
    * ALL - resets all radio settings
