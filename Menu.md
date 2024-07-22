@@ -16,7 +16,7 @@ Once the menu item is selected, pressing the `UP` and `DOWN` arrow buttons will 
 
 The number in front of the menu-item-description is a **_menu item number_** that can be used for quick selection
 1. `Step` - step of the frequency (in kHz), `UP` and `DOWN` buttons change frequency by this value, also you can only set a frequency that is multiple of half of this value.
-1. `Power` - radio output power (LOW / MID / HIGH). Note that LOW power can be tune via the SetLow menu (55/63). 
+1. `Power` - radio output power (LOW 1 / LOW 2 / LOW 3 / LOW 4 / LOW 5 / MID / HIGH / USER). Note that USER power can be tune via the SetPwr menu (56/64). 
 1. `RxDCS` - receiver Digital-Coded Squelch, if you enable this, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `RxCTCS` - receiver Continuous Tone-Coded Squelch System, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `TxDCS` - transmitter Digital-Coded Squelch, radio will send given code while transmitting
@@ -86,12 +86,14 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * CROSS BAND - always transmits on the primary and listens on the secondary frequency (`XB`)
    * MAIN TX DUAL RX - always transmits on the primary, listens to both (`DW`)
 1. `Sql` - squelch sensitivity level
-1. `SetLow` - sets Low Power
-   * < 20mW
-   * 125 mW
-   * 250 mW
-   * 500 mW (upper limit under PMR band...)
-   * 1W
+1. `SetPower` - sets USER Power
+   * LOW 1 (< ~20mW)
+   * LOW 2 (~125 mW)
+   * LOW 3 (~250 mW)
+   * LOW 4 (~500 mW, upper limit under PMR band...)
+   * LOW 5 (~1W)
+   * MID (~2W)
+   * HIGH (~5W)
 1. `SetPtt` - sets PTT usage
    * CLASSIC
    * ONEPUSH
