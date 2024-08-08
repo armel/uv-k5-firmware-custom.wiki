@@ -57,6 +57,8 @@ If you set up the scanning lists you can start scanning by using [custom button 
 
 Note that, during scan, you can change scan list by toggle key 0 (List 0), 1 (List 1), 2 (List 2), 3 (List 3), 4 (List 123), 5 (ALL).
 
+Finally, you can exclude a memory channel during the scan with a long press on `M` button.
+
 ## Common frequency / channel scanning features
 
 You can change the scan direction while scanning with `UP` and `DOWN` buttons.
