@@ -29,6 +29,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `BusyCL` - busy channel lockout, blocks radio from transmitting when signal is being received
 1. `Compnd` - compander (compressor / expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
 1. `Mode` - demodulation mode, default is FM, AM / USB can be used for listening only
+1. `TXLock` - enable or disable the channel's transmit mode (TX) 
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
 1. `ScAdd3` - add channel to scan list 3
@@ -132,8 +133,6 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
     * GB HAM (144-148, 430-440)
     * (137-174, 400-430)
     * (137-174, 400-438)
-    * PMR 446 - **disables TX on all frequencies except on PMR 446 band**
-    * GMRS, FRS, MURS
     * DISABLE ALL - disables TX on all frequencies
     * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `Tx 200` - enables TX on 200MHz
