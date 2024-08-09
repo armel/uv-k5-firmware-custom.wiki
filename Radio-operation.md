@@ -29,6 +29,20 @@ At the top of the screen, on the first line, appears the status bar. It displays
 > [!NOTE]
 > About RxMode, MO means MAIN ONLY, DW means MAIN TX / DUAL RX, DWR means DUAL RX RESPOND and XB means CROSS BAND. 
 
+# About the FLock and TXLock menus
+
+In the past, there were a few band plans in the F Lock menu to meet various requests: PMR 446, FRS/GMRS/MURS, etc. However, adding new F Lock options always took up a lot of memory: new options in the F Lock menu, storing frequencies (for specialists, these are uint32_t each time, so they are very memory-consuming), etc.
+
+Now, it must be recognized that it was complicated, if not impossible, to offer band plans that could cover and meet all expectations. There are too many variations from one country to another. Additionally, nothing is planned for combining multiple frequency plans from the F Lock menu. For example, opening both the PMR 446 and LPD bands. In summary, F Lock is too limited and not scalable.
+
+Here is the solution:
+
+1 - Select the most suitable band plan from the F Lock menu. For example, if you have a callsign and live in Europe, select CE HAM. If you don’t have a callsign and are just an SWL, select DISABLE ALL, which is safer.
+
+2 - If you still want to transmit on a memory channel that isn’t open by the band plan (e.g., PMR 446, FRS/GMRS/MURS, Freenet, etc.), go to the TXLock menu and choose OFF. This will create an exception and allow you to transmit on this channel. 
+
+Note that if a memory channel is not open by the band plan, there will be a small padlock to the left of the name.
+
 # Frequency / Memory scanning
 
 ## Frequency scanning
