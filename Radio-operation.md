@@ -77,6 +77,16 @@ There is another option of DCS / CTCSS code scanning. Choose desired frequency o
 
 When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Side button 2️⃣`](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions#side-button-2%EF%B8%8F%E2%83%A3).
 
+# Air Copy
+
+Air Copy is activated by holding PTT + SIDE BUTTON 2️⃣ while turning on the radio and than Release All Keys.
+
+This feature allows you to reproduce memory channels from one radio (source) to another (target) using FSK modulation. By default, transmission takes place on the LPD band (434.000 MHz) at low1 power (a few milliwats). 
+
+On the target radio, press `EXIT` key to start reception. On the source radio, press the `M` key to start transmission. 
+
+Wait for 120 packets to be sent from the source to the target. You may see a few packets lost, but this is not really important. Even if you lose 3 packets, that's a 2.5% loss. Out of 200 memory channels, this means that 195 will have been replicated correctly. It's often enough to repeat the operation a second time to have 100% of the channels replicated. 
+
 # TX on all bands
 
 ## Warning
