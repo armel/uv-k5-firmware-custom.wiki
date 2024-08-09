@@ -81,7 +81,7 @@ When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Side butto
 
 Air Copy is activated by holding PTT + SIDE BUTTON 2️⃣ while turning on the radio and than Release All Keys.
 
-This feature allows you to reproduce memory channels from one radio (source) to another (target) using FSK modulation. By default, transmission takes place on the LPD band (434.000 MHz) at low1 power (a few milliwats). 
+This feature allows you to reproduce memory channels from one radio (source) to another (target) using FSK modulation. By default, transmission takes place on the LPD band (434.000 MHz) at very low power (a few milliwats). 
 
 On the target radio, press `EXIT` key to start reception. On the source radio, press the `M` key to start transmission. 
 
