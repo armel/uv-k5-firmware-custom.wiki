@@ -41,7 +41,14 @@ Here is the solution:
 
 2 - If you still want to transmit on a memory channel that isn’t open by the band plan (e.g., PMR 446, FRS/GMRS/MURS, Freenet, etc.), go to the TXLock menu and choose OFF. This will create an exception and allow you to transmit on this channel. 
 
-Note that if a memory channel is not open by the band plan, there will be a small padlock to the left of the name.
+In a nutshell :
+
+* In memory channel or VFO mode, if the frequency is inside the band plan selected in FLock, you can transmit.
+* In memory channel or VFO mode, if the frequency is outside the band plan selected in FLock,
+  * you can transmit only if TXLock is OFF
+  * you cannot transmit if TXLock is ON
+
+Note that if a memory channel or VFO is outside the band plan and TXLock is ON, there will be a small padlock to the left of the name.
 
 # Frequency / Memory scanning
 
