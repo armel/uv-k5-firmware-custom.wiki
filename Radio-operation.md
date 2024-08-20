@@ -108,6 +108,9 @@ On the target radio, press `EXIT` key to start reception. On the source radio, p
 
 Wait for 120 packets to be sent from the source to the target. You may see a few packets lost, but this is not really important. Even if you lose 3 packets, that's a 2.5% loss. Out of 200 memory channels, this means that 195 will have been replicated correctly. It's often enough to repeat the operation a second time to have 100% of the channels replicated. 
 
+<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/AIR_COPY.png" width=256 />
+
+
 # TX on all bands
 
 ## Warning
