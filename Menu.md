@@ -16,7 +16,7 @@ Once the menu item is selected, pressing the `UP` and `DOWN` arrow buttons will 
 
 The number in front of the menu-item-description is a **_menu item number_** that can be used for quick selection
 1. `Step` - step of the frequency (in kHz), `UP` and `DOWN` buttons change frequency by this value, also you can only set a frequency that is multiple of half of this value.
-1. `Power` - radio output power (LOW 1 / LOW 2 / LOW 3 / LOW 4 / LOW 5 / MID / HIGH / USER). Note that USER power can be tune via the SetPwr menu (56/64). 
+1. `Power` - radio output power (LOW 1 / LOW 2 / LOW 3 / LOW 4 / LOW 5 / MID / HIGH / USER). Note that USER power can be tune via the SetPwr menu (56/66). 
 1. `RxDCS` - receiver Digital-Coded Squelch, if you enable this, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `RxCTCS` - receiver Continuous Tone-Coded Squelch System, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `TxDCS` - transmitter Digital-Coded Squelch, radio will send given code while transmitting
