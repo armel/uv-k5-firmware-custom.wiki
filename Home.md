@@ -1,5 +1,9 @@
 Welcome to the uv-k5-f4hwn-firmware wiki!
 
+# Other translations
+
+Manuale tradotto in [italiano](https://www.forumradioamatori.it/forum/index.php?PHPSESSID=fb3bir9qaela0np9u15ok48i9j&topic=10251.0).
+
 # Chapters
 
 * [About this firmware](./About)
