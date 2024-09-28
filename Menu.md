@@ -48,9 +48,10 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SList2` - channels assigned to scan list 2
 1. `SList3` - channels assigned to scan list 3
 1. `ScnRev` - scan resume mode
-   * CARRIER - resume scan after signal disappears
-   * TIMEOUT - resume scan after 5 seconds pause
+   * CARRIER FAST - resume scan 100 milli seconds after signal disappears
+   * CARRIER SLOW - resume scan 2.5 seconds after signal disappears
    * STOP - after receiving a signal, stop the scan
+   * TIMEOUT - resume scan after [5 seconds to 2 minutes] pause
 1. `F1Shrt` - `SIDE BUTTON 1️⃣` short press function
 1. `F1Long` - `SIDE BUTTON 1️⃣` long press function
 1. `F2Shrt` - `SIDE BUTTON 2️⃣` short press function
@@ -120,8 +121,8 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * CLASSIC (big font, less informations)
    * TINY (small font, more informations)
 1. `SetTMR` - sets if RX and TX timers are displayed or not. 
+1. `SetOff` - sets transceiver deep sleep (OFF or 1 minute to 2 hours). 
   
-
 # Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys.
@@ -136,9 +137,6 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
     * (137-174, 400-438)
     * DISABLE ALL - disables TX on all frequencies
     * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
-1. `Tx 200` - enables TX on 200MHz
-1. `Tx 350` - enables TX on 350MHz
-1. `Tx 500` - enables TX on 500MHz
 1. `350 En` - enables RX on 350MHz
 1. `BatCal` - battery calibration, measure the voltage on the back of the radio, and adjust the value in the menu accordingly
 1. `BatTyp` - battery type, 1600mAh, 2200mAh and 3500mAh battery has very different discharge curve, this is used to calculate battery level percentage
