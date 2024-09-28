@@ -121,7 +121,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * CLASSIC (big font, less informations)
    * TINY (small font, more informations)
 1. `SetTMR` - sets if RX and TX timers are displayed or not. 
-1. `SetOff` - sets transceiver deep sleep (OFF or 1 minute to 2 hours). 
+1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours). 
   
 # Hidden menu
 
