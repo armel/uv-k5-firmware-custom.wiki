@@ -13,3 +13,5 @@ Manuale tradotto in [italiano](https://www.forumradioamatori.it/forum/index.php?
 * [Spectrum analyzer](./Spectrum-analyzer)
 * [FM broadcast radio receiver](./FM-broadcast-radio-receiver)
 * [Flashing the firmware](./Flashing-the-firmware)
+
+[MENU FIRMWARE F4HWN v3.4.pdf](https://github.com/user-attachments/files/17216132/MENU.FIRMWARE.F4HWN.v3.4.pdf)
