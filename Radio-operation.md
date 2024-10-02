@@ -50,6 +50,32 @@ In a nutshell :
 
 Note that if a memory channel or VFO is outside the band plan and TXLock is ON, there will be a small padlock to the left of the name.
 
+# About the SetOff menu
+
+The SetOff menu allows you to configure a timeout before your radio enters sleep mode. This delay can be set between 1 minute and 2 hours. If the SetOff option is set to OFF, the sleep mode will be disabled.
+
+For example, if you set the delay to 5 minutes and during this time there is:
+
+* no reception,
+* no transmission,
+* no button press,
+
+then your radio will automatically enter sleep mode. You will be notified 30 seconds before, with a screen blinking. 
+
+Once in sleep mode:
+
+* the screen will be completely off,
+* the red LED at the base of the antenna will blink,
+* the BK4819 module will go into sleep mode, waking up periodically every 10 seconds.
+
+To exit sleep mode, you simply need to:
+
+* receive a signal during the BK4819 periodic wake-up phase,
+* initiate a transmission by pressing the PTT button,
+* or press any other button.
+
+As an example, I tested the sleep mode on two K5(8) radios with calibrated and fully charged batteries, using the same settings, frequencies, and mode (DWR). The only difference was that one of the radios had sleep mode activated, while the other did not. After 36 hours of operation, the radio without sleep mode had only 20% battery remaining, while the one with sleep mode still had 60% battery.
+
 # Frequency / Memory scanning
 
 ## Frequency scanning
