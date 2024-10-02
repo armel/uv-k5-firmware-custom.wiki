@@ -62,6 +62,8 @@ For example, if you set the delay to 5 minutes and during this time there is:
 
 then your radio will automatically enter sleep mode. You will be notified 30 seconds before, with a screen blinking. 
 
+Note that sleep mode will be activated, even if you are in the scanning phase.
+
 Once in sleep mode:
 
 * the screen will be completely off,
