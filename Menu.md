@@ -48,16 +48,17 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SList2` - channels assigned to scan list 2
 1. `SList3` - channels assigned to scan list 3
 1. `ScnRev` - scan resume mode
-   * CARRIER FAST - resume scan 100 milli seconds after signal disappears
-   * CARRIER SLOW - resume scan 2.5 seconds after signal disappears
+   * CARRIER - after signal disappears, pause for [250 milliseconds to 20 seconds] before resuming scanning
    * STOP - after receiving a signal, stop the scan
-   * TIMEOUT - resume scan after [5 seconds to 2 minutes] pause
+   * TIMEOUT - resuming scanning after [5 seconds to 2 minutes] pause
 1. `F1Shrt` - `SIDE BUTTON 1️⃣` short press function
 1. `F1Long` - `SIDE BUTTON 1️⃣` long press function
 1. `F2Shrt` - `SIDE BUTTON 2️⃣` short press function
 1. `F2Long` - `SIDE BUTTON 2️⃣` long press function
 1. `M Long` - `M` button long press function
 1. `KeyLck` - auto keypad lock option
+    * OFF - disable automatic keypad lock
+    * Delay [15 seconds to 10 minutes] before automatic keypad locking
 1. `TxTOut` - max transmission time limit
 1. `BatSav` - battery save option, a rate between active time and sleep time
 1. `BatTxt` - additional battery value on the status bar in % or volts
