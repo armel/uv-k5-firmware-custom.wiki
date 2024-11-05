@@ -68,7 +68,7 @@ Once in sleep mode:
 
 * the screen will be completely off,
 * the red LED at the base of the antenna will blink,
-* the BK4819 module will go into sleep mode, waking up periodically every:
+* the BK4819 module will go into deep sleep mode, waking up periodically every:
 * * 2 seconds if BatSav is set to 1:1
 * * 4 seconds if BatSav is set to 1:2
 * * 6 seconds if BatSav is set to 1:3
