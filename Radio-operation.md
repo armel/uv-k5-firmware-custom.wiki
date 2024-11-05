@@ -68,7 +68,12 @@ Once in sleep mode:
 
 * the screen will be completely off,
 * the red LED at the base of the antenna will blink,
-* the BK4819 module will go into sleep mode, waking up periodically every 10 seconds.
+* the BK4819 module will go into sleep mode, waking up periodically every:
+* * 2 seconds if BatSav is set to 1:1
+* * 4 seconds if BatSav is set to 1:2
+* * 6 seconds if BatSav is set to 1:3
+* * 8 seconds if BatSav is set to 1:4
+* * 10 seconds if BatSav is set to 1:5
 
 To exit sleep mode, you simply need to:
 
@@ -76,7 +81,7 @@ To exit sleep mode, you simply need to:
 * initiate a transmission by pressing the PTT button,
 * or press any other button.
 
-As an example, I tested the sleep mode on two K5(8) radios with calibrated and fully charged batteries, using the same settings, frequencies, and mode (DWR). The only difference was that one of the radios had sleep mode activated, while the other did not. After 36 hours of operation, the radio without sleep mode had only 20% battery remaining, while the one with sleep mode still had 60% battery.
+As an example, I tested the sleep mode on two K5(8) radios with calibrated and fully charged batteries, using the same settings, frequencies, mode (DWR) and BatSav set to 1:5. The only difference was that one of the radios had sleep mode activated, while the other did not. After 36 hours of operation, the radio without sleep mode had only 20% battery remaining, while the one with sleep mode still had 60% battery.
 
 # Frequency / Memory scanning
 
