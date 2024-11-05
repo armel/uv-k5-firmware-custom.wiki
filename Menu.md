@@ -58,7 +58,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `M Long` - `M` button long press function
 1. `KeyLck` - auto keypad lock option (OFF or 15 seconds to 10 minutes before automatic keypad locking)
 1. `TxTOut` - max transmission time limit
-1. `BatSav` - battery save option, a rate between active time and sleep time
+1. `BatSav` - battery save option, a rate between active time and sleep time (OFF, 1:1 to 1:5)
 1. `BatTxt` - additional battery value on the status bar in % or volts
 1. `Mic` - microphone sensitivity
 1. `MicBar` - microphone bar that appears while transmitting (⛔️ **not available with the Voxless version**)
@@ -95,15 +95,15 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * LOW 5 (~1W)
    * MID (~2W)
    * HIGH (~5W)
-1. `SetPtt` - sets PTT usage
+1. `SetPTT` - sets PTT usage
    * CLASSIC
    * ONEPUSH
-1. `SetTot` - sets TOT alert
+1. `SetTOT` - sets TOT alert
    * OFF
    * SOUND
    * VISUAL
    * ALL (_VISUAL + SOUND_)
-1. `SetEot` - sets EOT alert (useful for pauses between 2 transmissions)
+1. `SetEOT` - sets EOT alert (useful for pauses between 2 transmissions)
    * OFF
    * SOUND
    * VISUAL
@@ -119,8 +119,9 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetGUI` - sets GUI design
    * CLASSIC (big font, less informations)
    * TINY (small font, more informations)
-1. `SetTMR` - sets if RX and TX timers are displayed or not
+1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
+1. `SetNFM` - sets Narrow FM to Narrow or Narrower
   
 # Hidden menu
 
