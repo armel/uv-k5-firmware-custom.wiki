@@ -121,7 +121,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * TINY (small font, more informations)
 1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
-1. `SetNFM` - sets Narrow FM to Narrow or Narrower
+1. `SetNFM` - sets Narrow FM to Narrow or Narrower (⛔️ **not available with the Voxless version**)
   
 # Hidden menu
 
