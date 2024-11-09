@@ -39,7 +39,7 @@ Short press `* Scan` starts manual scan. The radio scans from the current freque
 
 # Button functions
 
-* `1 BAND` - switch bands (frequency ranges)
+* `1 BAND` - long press, switch bands (frequency ranges)
 * `3 VFO/MR` - switch frequency/memory mode
 * `* SCAN`
    * short press - start single scan
