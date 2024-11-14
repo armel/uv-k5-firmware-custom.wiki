@@ -155,13 +155,13 @@ I would like to clarify that I am not an expert in emergency services; however, 
 
 ## Overview
 
-The RescueOps edition has been specifically developed to integrate into a communication system designed for first responders (firefighters, etc.). It does not include the bandscope or FM broadcast reception, which are likely unnecessary in this context. However, it includes support for Aircopy (potentially useful in the field, away from a PC), NOAA weather broadcasts (for North America), and enhanced Flashlight functionality, which can be set to fixed, blinking, or SOS modes. Additionally, a new menu has been added: SetKey. This menu allows users to select a key to activate RescueOps mode upon startup of the transceiver.
+The RescueOps edition has been specifically developed to integrate into a communication system designed for first responders (firefighters, etc.). It does not include the bandscope or FM broadcast reception, which are likely unnecessary in this context. However, it includes support for Aircopy (potentially useful in the field, away from a PC), NOAA weather broadcasts (for North America), and enhanced Flashlight functionality, which can be set to fixed, blinking, or SOS modes. Additionally, a new menu has been added: SetKey. This menu allows users to select a key to activate RescueOps mode upon startup of the transceiver. Take a look to menu 70 (default Key is `MENU`, but it's possible too choose between `MENU`, `UP`, `DOWN`, `EXIT` and `* SCAN`).
 
 ## Usage
 
 By default, the transceiver functions like any other firmware version, allowing access to menus (and hidden menus), long presses or F key combinations to activate various functions directly from the keyboard (e.g., to start a scan or adjust transmission power), as well as shortcuts.
 
-However, if the transceiver is turned on while pressing both the PTT AND the key configured in SetKey menu (take a look to menu 70, default Key is the `MENU` key, but it's possible too choose between `MENU`, `UP`, `DOWN`, `EXIT` and `* SCAN`), it will switch to RescueOps mode, triggering the following changes:
+However, if the transceiver is turned on while pressing both the PTT AND the key configured in SetKey menu, it will switch to RescueOps mode, triggering the following changes:
 
 - Display switches to Main Only mode (large text and single VFO),
 - Locks the menu,
