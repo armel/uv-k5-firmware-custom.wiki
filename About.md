@@ -14,6 +14,14 @@ Anyway, have fun.
 > [!CAUTION]
 > I recommend to backup your eeprom with [k5prog](https://github.com/sq5bpf/k5prog) before playing with alternative firmwares. It's a good reflex to have. 
 
+# About the different editions
+
+There are currently 4 different editions of this firmware
+* Bandscope : all features, with bandscope (spectrum analyzer) support, but without broadcast FM support
+* Broadcast : all features, with broadcast FM support, but without bandscope support
+* RescueOps : all features, without bandscope and FM broadcast support, but specifically developed to integrate into a communication system designed for first responders (firefighters, etc.).
+* Voxless : bandscope and broadcast FM support, but without some features. For example, VOX, Audio bar, Air Copy and new bandscope evolutions since v3.0, scan resume mode, etc. are not available. This edition will no longer evolve, due to a lack of free space in flash memory.
+
 # Additional features
 
 Here's a list of the changes I've made...
