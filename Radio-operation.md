@@ -171,7 +171,7 @@ However, if the transceiver is turned on while pressing both the PTT AND the key
 
 Short and long presses on F1 and F2, as well as long presses on M, remain available for shortcuts. This configuration is the responsibility of the person in charge of setting up the transceiver. If shortcuts are not desired, they can simply be set to the action NONE.
 
-Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey.
+Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey menu.
 
 # TX on all bands
 
