@@ -147,11 +147,11 @@ Wait for 120 packets to be sent from the source to the target. You may see a few
 
 <img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/AIR_COPY.png" width=256 />
 
-# RescueOps
+# RescueOps Edition
 
 ## Disclaimer
 
-I would like to clarify that I am not an expert in emergency services; however, this edition has been developed with the intent to meet the communication needs of first responders as effectively as possible. I am open to improvement suggestions from professionals, within the limits of my abilities, the time available to me and the technical capabilities of the transceiver.
+I would like to clarify that I am not an expert in emergency services; however, this special edition has been developed with the intent to meet the communication needs of first responders as effectively as possible. I am open to improvement suggestions from professionals, within the limits of my abilities, the time available to me and the technical capabilities of the transceiver.
 
 ## Overview
 
