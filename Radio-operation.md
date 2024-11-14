@@ -147,6 +147,31 @@ Wait for 120 packets to be sent from the source to the target. You may see a few
 
 <img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/AIR_COPY.png" width=256 />
 
+# RescueOps
+
+## Disclaimer
+
+I would like to clarify that I am not an expert in emergency services; however, this version has been developed with the intent to meet the communication needs of first responders as effectively as possible. I am open to improvement suggestions from professionals, within the limits of my abilities and the technical capabilities of the transceiver.
+
+## Overview
+
+The RescueOps edition has been specifically developed to integrate into a communication system designed for first responders (firefighters, etc.). It does not include the bandscope or FM broadcast reception, which are likely unnecessary in this context. However, it includes support for Aircopy (potentially useful in the field, away from a PC), NOAA weather broadcasts (for North America), and enhanced Flashlight functionality, which can be set to fixed, blinking, or SOS modes. Additionally, a new menu has been added: SetKey. This menu allows users to select a key to activate RescueOps mode upon startup of the transceiver.
+
+## Usage
+
+By default, the transceiver functions like any other firmware version, allowing access to menus (and hidden menus), long presses or F key combinations to activate various functions directly from the keyboard (e.g., to start a scan or adjust transmission power), as well as shortcuts.
+
+However, if the transceiver is turned on while pressing both the PTT AND the key configured in SetKey (default is the Menu key), it will switch to RescueOps mode, triggering the following changes:
+
+- Display switches to Main Only mode (large text and single VFO),
+- Locks the menu,
+- Disables long presses and F key combinations,
+- Prevents restarting in Hidden Menus mode.
+- The keyboard can only be used to change memory channels, just as with the UP and DOWN keys.
+
+Short and long presses on F1 and F2, as well as long presses on M, remain available for shortcuts. This configuration is the responsibility of the person in charge of setting up the transceiver. If shortcuts are not desired, they can simply be set to the action NONE.
+
+Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey (default is the Menu key).
 
 # TX on all bands
 
