@@ -2,7 +2,7 @@ Welcome to the uv-k5-f4hwn-firmware wiki!
 
 # Other translations
 
-* Manuel traduit en [Français](https://github.com/user-attachments/files/17654291/MENU.FIRMWARE.F4HWN.v3.6.pdf).
+* Manuel traduit en [Français](https://github.com/user-attachments/files/17876980/MENU.FIRMWARE.F4HWN.v3.7.pdf).
 * Manuale tradotto in [Italiano](https://www.forumradioamatori.it/forum/index.php?PHPSESSID=fb3bir9qaela0np9u15ok48i9j&topic=10251.0).
 
 # Chapters
