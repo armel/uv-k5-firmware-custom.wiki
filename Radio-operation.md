@@ -60,7 +60,7 @@ For example, if you set the delay to 5 minutes and during this time there is:
 * no transmission,
 * no button press,
 
-then your radio will automatically enter sleep mode. You will be notified 30 seconds before, with a screen blinking. 
+then your radio will automatically enter sleep mode. You will be notified 10 seconds before, with a screen blinking. 
 
 Note that sleep mode will be activated, even if you are in the scanning phase (without any reception, of course).
 
