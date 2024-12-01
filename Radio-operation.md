@@ -163,9 +163,8 @@ By default, the transceiver functions like any other firmware version, allowing 
 
 However, if the transceiver is turned on while pressing both the PTT AND the key configured in SetKey menu, it will switch to RescueOps mode, triggering the following changes:
 
-- Display switches to Main Only mode (large text and single VFO),
 - Locks the menu,
-- Disables long presses and F key combinations,
+- Disables long presses and F key combinations (except A/B and Keylock),
 - Prevents restarting in Hidden Menus mode.
 - The keyboard can only be used to change memory channels, just as with the UP and DOWN keys.
 
