@@ -170,6 +170,11 @@ However, if the transceiver is turned on while pressing both the PTT AND the key
 
 Short and long presses on F1 and F2, as well as long presses on M, remain available for shortcuts. This configuration is the responsibility of the person in charge of setting up the transceiver. If shortcuts are not desired, they can simply be set to the action NONE.
 
+Note that the RescueOps edition offers 2 new actions: 
+- POWER HIGH, which lets you quickly switch to the maximum power of 5 Watts, if required,
+- REMOVE OFFSET, to remove the offset of a memory channel, if present. 
+These 2 actions were added at the request of rescue professionals and correspond to needs in the field. 
+
 Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey menu.
 
 # TX on all bands
