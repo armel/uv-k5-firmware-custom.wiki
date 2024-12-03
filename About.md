@@ -22,7 +22,7 @@ There are currently 3 different editions of this firmware:
 * [RescueOps](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#rescueops-edition): all features, without bandscope and FM broadcast support, but specifically developed to integrate into a communication system designed for first responders (firefighters, etc.).
 
 > [!CAUTION]
-> Voxless edition with bandscope and broadcast FM support, but without some features will no longer evolve since version 3.7, due to a lack of free space in flash memory.
+> Voxless edition with bandscope and broadcast FM support, but without some features (Vox, MicBar, AirCopy, etc.) will no longer evolve since version 3.7, due to a lack of free space in DP32G030 flash memory.
 
 # Additional features
 
