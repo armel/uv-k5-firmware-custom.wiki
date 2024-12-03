@@ -16,11 +16,13 @@ Anyway, have fun.
 
 # About the different editions
 
-There are currently 4 different editions of this firmware
+There are currently 3 different editions of this firmware:
 * Bandscope : all features, with bandscope (spectrum analyzer) support, but without broadcast FM support
 * Broadcast : all features, with broadcast FM support, but without bandscope support
 * [RescueOps](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#rescueops-edition) : all features, without bandscope and FM broadcast support, but specifically developed to integrate into a communication system designed for first responders (firefighters, etc.).
-* Voxless : bandscope and broadcast FM support, but without some features. For example, VOX, audio bar, air copy and new bandscope evolutions since v3.0, scan resume mode, etc. are not available. This edition will no longer evolve, due to a lack of free space in flash memory.
+
+> [!CAUTION]
+> Voxless edition with bandscope and broadcast FM support, but without some features will no longer evolve since version 3.7, due to a lack of free space in flash memory.
 
 # Additional features
 
