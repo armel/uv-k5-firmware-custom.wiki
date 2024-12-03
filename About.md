@@ -17,8 +17,8 @@ Anyway, have fun.
 # About the different editions
 
 There are currently 3 different editions of this firmware:
-* [Bandscope](https://github.com/armel/uv-k5-firmware-custom/wiki/Spectrum-analyzer) : all features, with bandscope (spectrum analyzer) support, but without broadcast FM support
-* [Broadcast](https://github.com/armel/uv-k5-firmware-custom/wiki/FM-broadcast-radio-receiver) : all features, with broadcast FM support, but without bandscope support
+* [Bandscope](https://github.com/armel/uv-k5-firmware-custom/wiki/Spectrum-analyzer) : all features, with bandscope (spectrum analyzer) support, but without broadcast FM support,
+* [Broadcast](https://github.com/armel/uv-k5-firmware-custom/wiki/FM-broadcast-radio-receiver) : all features, with broadcast FM support, but without bandscope support,
 * [RescueOps](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#rescueops-edition) : all features, without bandscope and FM broadcast support, but specifically developed to integrate into a communication system designed for first responders (firefighters, etc.).
 
 > [!CAUTION]
