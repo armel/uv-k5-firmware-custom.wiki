@@ -112,4 +112,6 @@ Available functions:
 * MAIN ONLY - switch display mode between [DW / DWR / XB] and MO
 * PTT - switch PTT mode CLASSIC / ONEPUSH
 * WIDE NARROW - switch between WIDE and NARROW
+* POWER HIGH - switch to the maximum power of 5 Watts (RescueOps edition only)
+* REMOVE OFFSET - remove the offset of a memory channel, if present (RescueOps edition only)
 
