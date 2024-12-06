@@ -159,7 +159,8 @@ The RescueOps edition has been specifically developed to integrate into a commun
 
 ## Usage
 
-> [!NOTE] [Emanuele](https://github.com/emanuelegissi), a member of the “[Corpo nazionale dei Vigili del fuoco](https://en.wikipedia.org/wiki/Vigili_del_Fuoco)”, has written a [documentation](https://github.com/emanuelegissi/uv-k5-firmware-custom/wiki) specifically dedicated to the use of the RescueOps edition. Many thanks to him.
+> [!NOTE]
+> [Emanuele](https://github.com/emanuelegissi), a member of the “[Corpo nazionale dei Vigili del fuoco](https://en.wikipedia.org/wiki/Vigili_del_Fuoco)”, has written a [documentation](https://github.com/emanuelegissi/uv-k5-firmware-custom/wiki) specifically dedicated to the use of the RescueOps edition. Many thanks to him.
 
 By default, the transceiver functions like any other firmware version, allowing access to menus (and hidden menus), long presses or F key combinations to activate various functions directly from the keyboard (e.g., to start a scan or adjust transmission power), as well as shortcuts.
 
