@@ -1,6 +1,6 @@
 Welcome to the uv-k5-f4hwn-firmware wiki!
 
-## Other translations
+# Other translations
 
 The Wiki can be translated into other languages using Google translate. Four languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
