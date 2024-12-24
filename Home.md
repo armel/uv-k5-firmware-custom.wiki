@@ -2,7 +2,7 @@ Welcome to the uv-k5-f4hwn-firmware wiki!
 
 # Other translations
 
-The Wiki can be translated into other languages using Google translate. Four languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
+The wiki can be translated into other languages using Google translate. Four languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
 * [Tłumaczenie polskie / Polish translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl)
