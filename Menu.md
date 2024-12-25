@@ -122,10 +122,12 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
 1. `SetNFM` - sets Narrow FM to Narrow or Narrower (⛔️ **not available with the Voxless version**)
-  
+1. `SetKey` - sets key to activate RescueOps mode upon startup of the transceiver (⛔️ **only with the RescueOps version**)
+1. `SetNWR` - sets NOAA Weather Radio (⛔️ **only for USA users and only with the RescueOps version**)
+
 # Hidden menu
 
-Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys.
+Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys (on RescueOps edition, first index is 71, not 69).
 
 69. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
