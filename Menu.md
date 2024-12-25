@@ -61,7 +61,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `BatSav` - battery save option, a rate between active time and sleep time (OFF, 1:1 to 1:5)
 1. `BatTxt` - additional battery value on the status bar in % or volts
 1. `Mic` - microphone sensitivity
-1. `MicBar` - microphone bar that appears while transmitting (⛔️ **not available with the Voxless version**)
+1. `MicBar` - microphone bar that appears while transmitting (⛔️ **not available with the old Voxless edition**)
 1. `ChDisp` - channel display style
 1. `POnMsg` - power on message
 1. `BLTime` - backlight duration
@@ -79,7 +79,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `D ST` - DTMF side tone switch, lets you hear transmitted tones in the radio speaker
 1. `D Prel` - DTMF pre-load time
 1. `D Live` - displays DTMF codes received by radio in the middle of the screen
-1. `VOX` - voice TX activation sensitivity level VOX Setting (⛔️ **not available with the Voxless version**)
+1. `VOX` - voice TX activation sensitivity level VOX Setting (⛔️ **not available with the old Voxless edition**)
 1. `SysInf` - battery voltage and percentage
 1. `RxMode` - sets how the upper and lower frequency is used
    * MAIN ONLY - always transmits and listens on the main frequency (`MO`)
@@ -121,9 +121,9 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * TINY (small font, more informations)
 1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
-1. `SetNFM` - sets Narrow FM to Narrow or Narrower (⛔️ **not available with the Voxless version**)
-1. `SetKey` - sets key to activate RescueOps mode upon startup of the transceiver (⛔️ **only with the RescueOps version**)
-1. `SetNWR` - sets NOAA Weather Radio (⛔️ **only for USA users and only with the RescueOps version**)
+1. `SetNFM` - sets Narrow FM to Narrow or Narrower
+1. `SetKey` - sets key to activate RescueOps mode upon startup of the transceiver (⛔️ **only with the RescueOps edition**)
+1. `SetNWR` - sets NOAA Weather Radio (⛔️ **for USA and only with the RescueOps edition**)
 
 # Hidden menu
 
