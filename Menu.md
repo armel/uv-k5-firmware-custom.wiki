@@ -122,8 +122,13 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
 1. `SetNFM` - sets Narrow FM to Narrow or Narrower
-1. `SetKey` - sets key to activate RescueOps mode upon startup of the transceiver (⛔️ **only with the RescueOps edition**)
-1. `SetNWR` - sets NOAA Weather Radio (⛔️ **for USA and only with the RescueOps edition**)
+
+# RescueOps edition
+
+There are 2 additional menu options with the RescuOps edition
+
+69. `SetKey` - sets key to activate RescueOps mode upon startup of the transceiver
+1. `SetNWR` - sets NOAA Weather Radio (for USA only)
 
 # Hidden menu
 
