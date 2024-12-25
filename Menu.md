@@ -123,7 +123,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
 1. `SetNFM` - sets Narrow FM to Narrow or Narrower
 
-# RescueOps edition
+# Additional menu on RescueOps edition
 
 There are 2 additional menu options with the RescuOps edition
 
