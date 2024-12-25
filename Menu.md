@@ -132,7 +132,7 @@ There are 2 additional menu options with the RescuOps edition
 
 # Hidden menu
 
-Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys (on RescueOps edition, first index is 71, not 69).
+Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys (on RescueOps edition, first index is 71, not 69, because of the 2 additional menu options).
 
 69. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
