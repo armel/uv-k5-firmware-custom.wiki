@@ -11,7 +11,7 @@ The wiki can be translated into other languages using Google translate. Four lan
 
 # Other Manuals
 
-* [Manuel](https://github.com/user-attachments/files/18087556/La.Radio.mais.version.3.8.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
+* [Manuel](https://github.com/user-attachments/files/18348900/La.Radio.mais.version.3.9.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
 * [Manuel](https://github.com/user-attachments/files/18293301/MENU.FIRMWARE.F4HWN.v3.9.pdf) en Français rédigé par Alain 14UVR010 du groupe FaceBook [UV-K5 France](https://www.facebook.com/groups/768226204923260). Merci Alain 🙏🏻
 * [Manuale](https://www.forumradioamatori.it/forum/index.php?PHPSESSID=fb3bir9qaela0np9u15ok48i9j&topic=10251.0) tradotto in Italiano.
 
