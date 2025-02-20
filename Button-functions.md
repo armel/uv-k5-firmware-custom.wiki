@@ -101,7 +101,7 @@ Available functions:
 * POWER - switch radio output power: L (Low) / M (Medium) / H (High)
 * MONITOR - switch monitor mode ON / OFF
 * SCAN - start channels/frequency scanning
-* VOX - turn voice activation function ON / OFF (⛔️ __disable in Voxless edition__)
+* VOX - turn voice activation function ON / OFF (⛔️ __disable in Basic edition__)
 * FM RADIO - turn FM radio ON / OFF (⛔️ __Broadcast edition only__)
 * 1750Hz - send 1750Hz toneburst
 * LOCK KEYPAD - lock / unlock the keypad
@@ -112,6 +112,7 @@ Available functions:
 * MAIN ONLY - switch display mode between [DW / DWR / XB] and MO
 * PTT - switch PTT mode CLASSIC / ONEPUSH
 * WIDE NARROW - switch between WIDE and NARROW
+* MUTE - mutes speaker volume (⛔️ __disable in Basic edition__)
 * POWER HIGH - switch to the maximum power of 5 Watts (⛔️ __RescueOps edition only__)
 * REMOVE OFFSET - remove the offset of a memory channel, if present (⛔️ __RescueOps edition only__)
 
