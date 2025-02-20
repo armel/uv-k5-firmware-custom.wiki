@@ -108,7 +108,7 @@ The number in front of the menu-item-description is a **_menu item number_** tha
    * SOUND
    * VISUAL
    * ALL (_VISUAL + SOUND_)
-1. `SetCtr` - sets LCD contrast
+1. `SetCtr` - sets LCD contrast (⛔️ **not functional with the Basic edition**)
 1. `SetInv` - sets LCD inverted (best for night vision)
 1. `SetLck` - sets keyboard lock usage
    * KEYS
