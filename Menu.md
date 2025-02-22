@@ -142,6 +142,8 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
     * GB HAM (144-148, 430-440)
     * (137-174, 400-430)
     * (137-174, 400-438)
+    * PMR 446
+    * GMRS FRS MURS
     * DISABLE ALL - disables TX on all frequencies
     * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `350 En` - enables RX on 350MHz
