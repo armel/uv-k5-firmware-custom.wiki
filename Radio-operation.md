@@ -39,7 +39,7 @@ Here is the solution:
 
 1 - Select the most suitable band plan from the F Lock menu. For example, if you have a callsign and live in Europe, select CE HAM. If you don’t have a callsign and are just an SWL, select DISABLE ALL, which is safer.
 
-2 - If you still want to transmit on a memory channel that isn’t open by the band plan (e.g., PMR 446, FRS/GMRS/MURS, Freenet, etc.), go to the TXLock menu and choose OFF. This will create an exception and allow you to transmit on this channel. 
+2 - If you still want to transmit on a memory channel that isn’t open by the band plan, go to the TXLock menu and choose OFF. This will create an exception and allow you to transmit on this channel. 
 
 In a nutshell :
 
