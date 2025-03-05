@@ -180,6 +180,12 @@ These 2 actions were added at the request of rescue professionals and correspond
 
 Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey menu.
 
+# Resume Mode (⛔️ **disable in Basic edition**)
+
+If you're using the Bandscope, Broadcast, or RescueOps edition, your transceiver will restart in the same state it was in before being turned off. So, if it was in Bandscope mode, listening to FM Broadcast, or scanning, it will automatically resume that state upon the next startup. This feature is not implemented in the Basic edition (not enough memory space).
+
+while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the Basic edition (not enough memory space). 
+
 # TX on all bands
 
 ## Warning
