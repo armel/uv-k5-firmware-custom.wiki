@@ -184,8 +184,6 @@ Once in RescueOps mode, each normal startup will keep the transceiver in this mo
 
 If you're using the Bandscope, Broadcast, or RescueOps edition, your transceiver will restart in the same state it was in before being turned off. So, if it was in Bandscope mode, listening to FM Broadcast, or scanning, it will automatically resume that state upon the next startup. This feature is not implemented in the Basic edition (not enough memory space).
 
-while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the Basic edition (not enough memory space). 
-
 # TX on all bands
 
 ## Warning
