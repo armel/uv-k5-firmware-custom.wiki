@@ -113,9 +113,9 @@ Note that, during scan, you can change scan list by toggle key 0 (List 0), 1 (Li
 
 Finally, you can exclude a memory channel during the scan with a long press on `M` button.
 
-## Scan resume (Bandscope or Broadcast version only)
+## Scan resume (Bandscope, Broadcast and RescueOps edition only)
 
-If you're using the Bandscope or Broadcast version and you switch off your transceiver while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the VoxLess version (not enought memory space). 
+If you're using the Bandscope or Broadcast version and you switch off your transceiver while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the Basic edition (not enought memory space). 
 
 ## Common frequency / channel scanning features
 
