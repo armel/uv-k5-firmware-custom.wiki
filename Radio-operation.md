@@ -115,7 +115,7 @@ Finally, you can exclude a memory channel during the scan with a long press on `
 
 ## Scan resume (⛔️ **disable in Basic edition**)
 
-If you're using the Bandscope or Broadcast version and you switch off your transceiver while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the Basic edition (not enought memory space). 
+If you're using the Bandscope, Broadcast or RescueOps edition and you switch off your transceiver while it's scanning, the scan will automatically resume the next time you restart it. This feature is not implemented in the Basic edition (not enough memory space). 
 
 ## Common frequency / channel scanning features
 
