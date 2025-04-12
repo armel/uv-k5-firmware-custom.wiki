@@ -37,5 +37,4 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * 🇺🇸 Spectrum Analyzer Guide
 [QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/egzumer/uv-k5-firmware-custom/files/13242741/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
 * 🇫🇷 Guide de l'Analyseur de Spectre
-[QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf](https://github.com/user-attachments/files/19721932/QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf)
-(rédigé par Stéphane Ribuot. Merci Stéphane 🙏🏻)
+[QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf](https://github.com/user-attachments/files/19721932/QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf), rédigé par Stéphane Ribuot. Merci Stéphane 🙏🏻
