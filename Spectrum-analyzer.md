@@ -28,13 +28,14 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP` and `DOWN` buttons
    * LNAs - Short Low Noise Amplifier
    * LNA - Low Noise Amplifier
-   * VGA - Variable Gain Amplifier (PGA - Programmable Gain Amplifier on old version < 4.1)
-   * BPF - Band Pass Filter (IF - Intermediate Frequency on old version < 4.1)
-
-So starting from version 4.1, VGA (Variable Gain Amplifier) replaces the previously used PGA (Programmable Gain Amplifier), and BPF (Band Pass Filter) replaces IF (Intermediate Frequency).
-In particular, the term IF was incorrect — it is indeed a band-pass filter, not an intermediate frequency.
+   * VGA - Variable Gain Amplifier (_PGA - Programmable Gain Amplifier on old versions < 4.1_)
+   * BPF - Band Pass Filter (_IF - Intermediate Frequency on old versions < 4.1_)
 
 * `EXIT` - exits to the previous screen of the spectrum analyzer
+
+> [!IMPORTANT]
+> So starting from version 4.1, VGA (Variable Gain Amplifier) replaces the previously used PGA (Programmable Gain Amplifier), and BPF (Band Pass Filter) replaces IF (Intermediate Frequency).
+> In particular, the term IF was incorrect — it is indeed a band-pass filter, not an intermediate frequency.
 
 # Documentation
 * 🇺🇸 Spectrum Analyzer Guide
