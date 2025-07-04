@@ -180,6 +180,16 @@ These 2 actions were added at the request of rescue professionals and correspond
 
 Once in RescueOps mode, each normal startup will keep the transceiver in this mode. To return to the default mode, with access to menus and hidden menus, simply repeat the startup operation while pressing both the PTT AND the key configured in SetKey menu.
 
+# Game Edition
+
+The Game edition lets you play a small breakout game.
+To start the game, press F+7.
+To exit, press EXIT.
+You can pause the game with M.
+Move the paddle using 4 or UP to go left, and 0 or DOWN to go right.
+
+This game has no ambition beyond fun — the idea was simply to explore what’s possible on the Quansheng K5, alongside its radio features. Think of it as a playful nod to the Nokia 3310 era.
+
 # Resume Mode (⛔️ **disable in Basic edition**)
 
 If you're using the Bandscope, Broadcast, or RescueOps edition, your transceiver will restart in the same state it was in before being turned off. So, if it was in Bandscope mode, listening to FM Broadcast, or scanning, it will automatically resume that state upon the next startup. This feature is not implemented in the Basic edition (not enough memory space).
