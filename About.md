@@ -98,7 +98,6 @@ Here's a list of the changes I've made...
 |:--:|:--:|:--:|
 | Dual Watch / Classic Smeter |  Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI|
 
-|![DW Tiny ScanRange](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_ScanRange.png)|![MO Classic](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/MO_Classic_Classic.png)|![FM](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/FM.png)|
+|![DW Tiny ScanRange](https://github.com/user-attachments/assets/94c09492-550d-4b77-86f3-f475ac2b9c3b)|![MO Classic](https://github.com/user-attachments/assets/c6e8b977-2b51-4c27-bbcf-1e93a3300ed9)|![FM](https://github.com/user-attachments/assets/79cf5b19-a7f4-44c6-95d6-d3272d2a4eaf)|
 |:--:|:--:|:--:|
 | Dual Watch / ScanRange | Main Only / Classic Smeter | FM Broadcast |
-
