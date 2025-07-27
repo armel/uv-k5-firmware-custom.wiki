@@ -3,7 +3,7 @@ Radio display is split into upper VFO and lower VFO. You can change upper/lower 
 
 Each VFO can operate independently of each other function in either frequency or channel mode. To switch modes select the desired VFO and press `F` + `3 VFO/MR` (or long press `3 VFO/MR`).
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png" width=256 />
+![DW](https://github.com/user-attachments/assets/61fa03f0-937d-49cb-9e26-619652f71a6f)
 
 In the `frequency mode` you manually type in the frequency with the keypad. You can also switch different options for that VFO in the menu (first 13 menu entries). If you setup the VFO, the settings can be saved to a memory channel by going into the menu `ChSave` and choosing the memory channel the VFO should be saved into.
 
@@ -225,3 +225,4 @@ CREDITS: https://github.com/Tunas1337/UV-K5-Modded-Firmwares#even-bigger-warning
 1. Enter menu `F-Lock`
 1. Choose option `UNLOCK ALL`
 1. Repeat steps 2-3 **3 times**. Do it carefully, if you confirm any other option in the process counter will get zeroed and you will have to repeat that **3 times** more.
+
