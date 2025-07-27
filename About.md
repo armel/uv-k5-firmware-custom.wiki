@@ -94,7 +94,7 @@ Here's a list of the changes I've made...
 
 # Some screenshots
 
-|![DW Classic Smeter](<img width="512" height="320" alt="screenshot_20250728_000319" src="https://github.com/user-attachments/assets/b9846224-2e95-4b8b-afd0-287068302a11" />)|![DW Tiny Smeter](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png)|![DW Tiny GUI](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_Tiny.png)|
+|![DW Classic Smeter](https://github.com/user-attachments/assets/b9846224-2e95-4b8b-afd0-287068302a11)|![DW Tiny Smeter](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png)|![DW Tiny GUI](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_Tiny.png)|
 |:--:|:--:|:--:|
 | Dual Watch / Classic Smeter |  Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI|
 
