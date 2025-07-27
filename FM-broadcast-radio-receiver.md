@@ -4,7 +4,7 @@ The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it u
 
 _During broadcast reception the active VFO still has priority. This means that any reception on the active VFO will temporarily disable broadcast reception and the radio switches to VFO reception. At the end of VFO reception the radio switches back to broadcast._
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/FM.png" width=256 />
+(https://github.com/user-attachments/assets/765b6d5b-153e-45f7-aa77-336e2ff13b94)
 
 # Basic operations
 
@@ -44,3 +44,4 @@ Short press `* Scan` starts manual scan. The radio scans from the current freque
 * `* SCAN`
    * short press - start single scan
    * long press - start auto scan (all memory channels will be deleted and replaced with scan result)
+
