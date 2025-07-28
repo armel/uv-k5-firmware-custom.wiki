@@ -95,9 +95,7 @@ Here's a list of the changes I've made...
 # Some screenshots
 
 |![DW Classic Smeter](https://github.com/user-attachments/assets/b9846224-2e95-4b8b-afd0-287068302a11)|![DW Tiny Smeter](https://github.com/user-attachments/assets/9a446279-28cd-421c-9ac6-3ac539d34e89)|![DW Tiny GUI](https://github.com/user-attachments/assets/376b6cb6-b037-4d89-999c-2582f3d08bfa)|
-|:--:|:--:|:--:|
+|---|---|---|
 | Dual Watch / Classic Smeter | Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI |
-
 |![DW Tiny ScanRange](https://github.com/user-attachments/assets/94c09492-550d-4b77-86f3-f475ac2b9c3b)|![MO Classic](https://github.com/user-attachments/assets/c6e8b977-2b51-4c27-bbcf-1e93a3300ed9)|![FM](https://github.com/user-attachments/assets/0e89940a-e4e6-4a12-90fa-0b43f7399f26)|
-|:--:|:--:|:--:|
-| Dual&nbsp;Watch&nbsp;/&nbsp;ScanRange | Main&nbsp;Only&nbsp;/&nbsp;Classic&nbsp;Smeter | FM&nbsp;Broadcast |
+| Dual Watch / ScanRange | Main Only / Classic Smeter | FM Broadcast |
