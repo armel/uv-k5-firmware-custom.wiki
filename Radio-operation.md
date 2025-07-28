@@ -16,7 +16,7 @@ Do not use Quansheng CPS it overwrites custom settings.
 
 At the top of the screen, on the first line, appears the status bar. It displays many information. Here are some examples:
 
-| Screenshot | Description |
+| Screenshot                | Description |
 | --- | --- |
 |![1](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_OP_LOCK_PERCENT_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, OP means PTT is set to ONEPUSH, the lock icon means the keypad is locked and you see the battery percentage. |
 |![2](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/PS_DW_CL_LOCK_VOLTAGE_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, CL means PTT is set to CLASSIC, the lock icon means the keypad is locked and you see the battery voltage. |
