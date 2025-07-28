@@ -2,7 +2,7 @@
 Press `F` + `5 NOAA` to turn on the **Spectrum analyzer**.<br>
 The current VFO/Memory frequency will be the **_center frequency_** of the spectrum sweep
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Spectrum.png" width=256 />
+![Spectrum Analyzer](https://github.com/user-attachments/assets/b07a92c4-931b-4cd4-9f30-538a08810b58)
 
 Spectrum analyzer can also be used with [**ScnRng** mode](./Radio-operation#scan-frequency-range-function)<br>
 NOTE: in this mode blacklist is limited to 15 frequecies
@@ -42,3 +42,4 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 [QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/egzumer/uv-k5-firmware-custom/files/13242741/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf), thank you José 🙏🏻 
 * 🇫🇷 Guide de l'Analyseur de Spectre
 [QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf](https://github.com/user-attachments/files/19721932/QuanSheng.UV_K5.Bandscope_F4HWN_v4.0.guide.FR.pdf), merci Stéphane 🙏🏻
+
