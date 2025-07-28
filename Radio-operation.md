@@ -24,7 +24,7 @@ At the top of the screen, on the first line, appears the status bar. It displays
 |![4](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/MO_OP_BL_PERCENT_BAT.png) | MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.  |
 |![5](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/CT_MO_OP_BL_PERCENT_BAT.png) | The RX timer on the left indicates how long it has been since you received a signal, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.   |
 |![6](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/SCAN_LIST_1.png) | The small 1 in reverse video and >< means you're currently scanning LIST 1, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.  |
-|![7](https://github.com/user-attachments/assets/66a34574-9789-4b94-8fa2-479c5511350c) | The ALL icon means you're currently scanning ALL channels, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.   |
+|![7](https://github.com/user-attachments/assets/66a34574-9789-4b94-8fa2-479c5511350c) | The ALL icon and >< means you're currently scanning ALL channels, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.   |
 
 > [!NOTE]
 > About RxMode, MO means MAIN ONLY, DW means MAIN TX / DUAL RX, DWR means DUAL RX RESPOND and XB means CROSS BAND. 
