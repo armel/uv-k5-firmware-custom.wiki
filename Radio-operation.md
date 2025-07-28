@@ -18,7 +18,7 @@ At the top of the screen, on the first line, appears the status bar. It displays
 
 | Screenshot of the Quansheng K5 running the F4HWN firmware                | Description |
 | --- | --- |
-|![1](img src="https://github.com/user-attachments/assets/193e4262-a36d-4578-a276-156f13625b59) | DWR means RxMode is set to DUAL RX RESPOND, OP means PTT is set to ONEPUSH, the F icon means the F Key has been pressed and you see the battery voltage. |
+|![1](https://github.com/user-attachments/assets/193e4262-a36d-4578-a276-156f13625b59) | DWR means RxMode is set to DUAL RX RESPOND, OP means PTT is set to ONEPUSH, the F icon means the F Key has been pressed and you see the battery voltage. |
 |![2](https://github.com/user-attachments/assets/dfd6808f-7606-4edb-9380-b5dc2e5e9c3e) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, CL means PTT is set to CLASSIC, the lock icon means the keypad is locked and you see the battery voltage. |
 |![3](https://github.com/user-attachments/assets/bde8c306-f32d-49f8-a600-bd9fa5516d3a) | PS means PowerSave is activated, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH and you see the battery percentage. |
 |![4](https://github.com/user-attachments/assets/9726c889-a037-4786-86e5-b633047d8bbd) | MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.  |
