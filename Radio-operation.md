@@ -182,8 +182,6 @@ Once in RescueOps mode, each normal startup will keep the transceiver in this mo
 
 # Game Edition
 
-![Game](https://github.com/user-attachments/assets/9b6c8ca1-2f98-45a9-a904-c37ac64dbbc6)
-
 The Game edition lets you play a small breakout game.
 
 * To start the game, press `F+7`.
@@ -192,6 +190,8 @@ The Game edition lets you play a small breakout game.
 * Move the paddle using `4` or `UP` to go left, and `0` or `DOWN` to go right.
 
 This game has no ambition beyond fun — the idea was simply to explore what’s possible on the Quansheng K5, alongside its radio features. Think of it as a playful nod to the Nokia 3310 era.
+
+![Game](https://github.com/user-attachments/assets/9b6c8ca1-2f98-45a9-a904-c37ac64dbbc6)
 
 # Resume Mode (⛔️ **disable in Basic edition**)
 
