@@ -182,6 +182,8 @@ Once in RescueOps mode, each normal startup will keep the transceiver in this mo
 
 # Game Edition
 
+![Game](https://github.com/user-attachments/assets/9b6c8ca1-2f98-45a9-a904-c37ac64dbbc6)
+
 The Game edition lets you play a small breakout game.
 
 * To start the game, press `F+7`.
@@ -225,4 +227,3 @@ CREDITS: https://github.com/Tunas1337/UV-K5-Modded-Firmwares#even-bigger-warning
 1. Enter menu `F-Lock`
 1. Choose option `UNLOCK ALL`
 1. Repeat steps 2-3 **3 times**. Do it carefully, if you confirm any other option in the process counter will get zeroed and you will have to repeat that **3 times** more.
-
