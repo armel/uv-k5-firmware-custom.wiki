@@ -16,9 +16,6 @@ The wiki can be translated into other languages using Google translate. Four lan
 * [Manuel](https://github.com/user-attachments/files/19736322/MENU.FIRMWARE.F4HWN.v4.0.pdf) en Français rédigé par Alain 14UVR010 du groupe FaceBook [UV-K5 France](https://www.facebook.com/groups/768226204923260). Merci Alain 🙏🏻
 * [Manuale](https://github.com/user-attachments/files/21078063/Quansheng.UV-K5.Manuale.Firmware.F4HWN.v4.1.-.Copia.pdf) tradotto in Italiano. Grazie [Pietss](https://github.com/pietss) 🙏🏻
 
-[MODE D'EMPLOI - Quansheng UV K5 Firmware F4HWN V4.1.pdf](https://github.com/user-attachments/files/21513389/MODE.D.EMPLOI.-.Quansheng.UV.K5.Firmware.F4HWN.V4.1.pdf)
-
-
 # Chapters
 
 * [About this firmware](./About)
