@@ -15,6 +15,8 @@ The wiki can be translated into other languages using Google translate. Four lan
 * [Manuel](https://github.com/user-attachments/files/18348900/La.Radio.mais.version.3.9.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
 * [Manuel](https://github.com/user-attachments/files/19736322/MENU.FIRMWARE.F4HWN.v4.0.pdf) en Français rédigé par Alain 14UVR010 du groupe FaceBook [UV-K5 France](https://www.facebook.com/groups/768226204923260). Merci Alain 🙏🏻
 * [Manuale](https://github.com/user-attachments/files/21078063/Quansheng.UV-K5.Manuale.Firmware.F4HWN.v4.1.-.Copia.pdf) tradotto in Italiano. Grazie [Pietss](https://github.com/pietss) 🙏🏻
+* [Manual](https://docs.google.com/document/d/e/2PACX-1vRWCdGw5Ycow5rdHmjd5qm-5Law3FKDucPhIGYgBlKgq535jCtJH1aoPR6sFHxmcUR3Tm-UR-oV_Skj/pub?urp=gmail_link) em Português do Brasil redigido por [TheSeaAngler](https://github.com/TheSeaAngler) 🇧🇷. Obrigado TheSeaAngler 🙏🏻
+
 
 # Chapters
 
