@@ -193,6 +193,22 @@ This game has no ambition beyond fun — the idea was simply to explore what’s
 
 ![Game](https://github.com/user-attachments/assets/9b6c8ca1-2f98-45a9-a904-c37ac64dbbc6)
 
+# K5 Viewer (⛔️ **disable in Basic edition and Game edition **)
+
+K5Viewer is a lightweight viewer that displays the live screen output of the Quansheng K5 transceiver (running F4HWN firmware), transmitted via UART to your computer through a Baofeng/Kenwood-style USB-to-Serial cable.
+
+> [!WARNING]
+> K5Viewer IS NOT A REMOTE CONTROL TOOL.
+
+Here is a quick tutorial for dummies:
+
+1️⃣ Flash your Quansheng K5 with F4HWN firmware v4.2 (Bandscope, Broadcast, or RescueOps edition only)
+2️⃣ Keep the K5 connected to your PC via the USB cable
+3️⃣ Go to [https://armel.github.io/k5viewer/](https://armel.github.io/k5viewer/)
+4️⃣ Click Connect (and select the serial port)
+
+That’s it. Nothing to install. Nothing to configure. Just plug and view 🤭
+
 # Resume Mode (⛔️ **disable in Basic edition**)
 
 If you're using the Bandscope, Broadcast, or RescueOps edition, your transceiver will restart in the same state it was in before being turned off. So, if it was in Bandscope mode, listening to FM Broadcast, or scanning, it will automatically resume that state upon the next startup. This feature is not implemented in the Basic edition (not enough memory space).
