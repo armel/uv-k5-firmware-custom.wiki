@@ -193,7 +193,7 @@ This game has no ambition beyond fun — the idea was simply to explore what’s
 
 ![Game](https://github.com/user-attachments/assets/9b6c8ca1-2f98-45a9-a904-c37ac64dbbc6)
 
-# K5 Viewer (⛔️ **disable in Basic edition and Game edition **)
+# K5 Viewer (⛔️ **disable in Basic & Game edition **)
 
 K5Viewer is a lightweight viewer that displays the live screen output of the Quansheng K5 transceiver (running F4HWN firmware), transmitted via UART to your computer through a Baofeng/Kenwood-style USB-to-Serial cable.
 
