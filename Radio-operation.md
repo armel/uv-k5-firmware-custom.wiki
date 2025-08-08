@@ -207,6 +207,8 @@ Here is a quick tutorial for dummies:
 3️⃣ Go to [https://armel.github.io/k5viewer/](https://armel.github.io/k5viewer/)
 4️⃣ Click Connect (and select the serial port)
 
+https://github.com/user-attachments/assets/62f67980-6f86-4b6f-b900-c293655a919c
+
 That’s it. Nothing to install. Nothing to configure. Just plug and view 🤭
 
 # Resume Mode (⛔️ **disable in Basic edition**)
