@@ -202,7 +202,7 @@ K5Viewer is a lightweight viewer that displays the live screen output of the Qua
 
 Here is a quick tutorial for dummies:
 
-1. Flash your Quansheng K5 with F4HWN firmware v4.2 (Bandscope, Broadcast, or RescueOps edition only)
+1. Flash your Quansheng K5 with F4HWN firmware v4.2 or v4.3 (Bandscope, Broadcast, or RescueOps edition only)
 2. Keep the K5 connected to your PC via the USB cable
 3. Go to [https://armel.github.io/k5viewer/](https://armel.github.io/k5viewer/)
 4. Click Connect (and select the serial port)
